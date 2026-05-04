@@ -4,10 +4,10 @@
 
 ***
 
-# [**CANtact**](https://github.com/ElectronicCats/cantact-hw/wiki/01.-Home)
-  * [Features](https://github.com/ElectronicCats/cantact-hw/wiki/01.-Home#features)
-  * [Technical Specifications](https://github.com/ElectronicCats/cantact-hw/wiki/01.-Home#technical-specifications)
-  * [Downloadable resources](https://github.com/ElectronicCats/cantact-hw/wiki/01.-Home#downloadable-resources)
+# [**CANtact**](https://github.com/ElectronicCats/cantact-hw/wiki)
+  * [Features](https://github.com/ElectronicCats/cantact-hw/wiki#features)
+  * [Technical Specifications](https://github.com/ElectronicCats/cantact-hw/wiki#technical-specifications)
+  * [Downloadable resources](https://github.com/ElectronicCats/cantact-hw/wiki#downloadable-resources)
 
 ***
 
