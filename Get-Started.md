@@ -40,7 +40,7 @@ Now, depending on your PC’s Operating System, you may need to install addition
 7. Wait until the process is complete.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/b9334608-7cce-4522-bced-49e11e99006f" height="400" />
+  <img src="https://github.com/user-attachments/assets/b9334608-7cce-4522-bced-49e11e99006f" height="350" />
  </p>
 
 ### Pre-requisites and process for Linux (Ubuntu)
@@ -57,12 +57,10 @@ Now, depending on your PC’s Operating System, you may need to install addition
   <img src="https://github.com/user-attachments/assets/df940ba9-2704-4df0-a603-699858211bee" height="400" />
  </p>
 
-3. Run the following command `sudo dfu-util -a 0 -d 0483:df11 -s 0x08000000:leave -D “Route_to_the_binary\gsusb_cantact_8b2b2b4.bin`.
-
-4. Wait until the process is complete.
+3. Run the following command `sudo dfu-util -a 0 -d 0483:df11 -s 0x08000000:leave -D “Route_to_the_binary\gsusb_cantact_8b2b2b4.bin`. and wait until the process is complete.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/3c6469f2-ed22-42a5-9054-a09561ce46e9" height="400" />
+  <img src="https://github.com/user-attachments/assets/3c6469f2-ed22-42a5-9054-a09561ce46e9" height="500" />
  </p>
 
 Once the firmware has been updated, CANtact will be able to work with:
@@ -97,7 +95,7 @@ By default, root privileges are required to interact with the CANtact device. To
 
 4. Press _Ctrl + X_ to exit the text editor.
 
-5. Reload the udev rules using the command `sudo udevadm control –reload-rules && sudo udevadm trigger`
+5. Reload the udev rules using the command `sudo udevadm control –reload-rules && sudo udevadm trigger`.
 
 ## CANtact CLI Tool
 
@@ -114,10 +112,10 @@ To install the CANtact CLI, follow these steps.
   <img src="https://github.com/user-attachments/assets/37c093a0-a8c1-401a-937f-3985f4feff30" height="400" />
  </p>
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/e01b603f-1a45-4331-94ff-5e4c43eab004" height="400" />
+  <img src="https://github.com/user-attachments/assets/e01b603f-1a45-4331-94ff-5e4c43eab004" height="420" />
  </p>
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/7b5b27af-f009-476a-b6c2-47ef7659cb5c" height="400" />
+  <img src="https://github.com/user-attachments/assets/7b5b27af-f009-476a-b6c2-47ef7659cb5c" height="420" />
  </p>
 
 2. Clone the [vcpkg](https://github.com/microsoft/vcpkg) repository in your local area. Use the `C:\` directory to store the folder.
@@ -127,7 +125,7 @@ To install the CANtact CLI, follow these steps.
 4. Run the command `.\bootstrap-vcpkg.bat`.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/a9565a8a-fc8c-45b1-ae0a-77713c714e18" height="400" />
+  <img src="https://github.com/user-attachments/assets/a9565a8a-fc8c-45b1-ae0a-77713c714e18" height="420" />
  </p>
 
 5. On Windows, search for the “Edit the system environment variables”. A pop-up window will open.
@@ -141,10 +139,10 @@ To install the CANtact CLI, follow these steps.
 7. On User Variables, create two new variables. You can assign a descriptive name. For the first one you can use the name “VCPKG_ROOT”, and the value must be the same directory where the folder was saved: `C:\vcpkg-master`. For the second one, let us use the name “VCPKG_DEFAULT_TRIPLET”, and the value must be `x64-windows-static-md`.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/2359a43b-049c-40ab-9a3e-7d3f2f111616" height="400" />
+  <img src="https://github.com/user-attachments/assets/2359a43b-049c-40ab-9a3e-7d3f2f111616" height="200" />
  </p>
 
-8. Save and confirm that the variables appear under User Variables.
+8. Save and confirm that the variables appear under _User Variables_.
 
  <p align="center">
   <img src="https://github.com/user-attachments/assets/48d7c58f-4d4d-413a-a03e-872403c0084f" height="400" />
@@ -162,7 +160,7 @@ To install the CANtact CLI, follow these steps.
 10. Create a new folder for _cargo_ in the `C:\` directory.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/ceaf9003-451f-48f8-a014-9fc2533ebb4f" height="400" />
+  <img src="https://github.com/user-attachments/assets/ceaf9003-451f-48f8-a014-9fc2533ebb4f" height="200" />
  </p>
 
 11. Create a new variable in the Environment variables, in the User Variables. Assign a name you can recognize for _cargo_.
@@ -180,13 +178,13 @@ To install the CANtact CLI, follow these steps.
 13. Verify the installation using the command `can –version`.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/709f2f11-46f1-4a4c-8993-5c20bb59c032" height="400" />
+  <img src="https://github.com/user-attachments/assets/709f2f11-46f1-4a4c-8993-5c20bb59c032" height="300" />
  </p>
 
 14. Use the command `can –help` to verify the available commands.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/994cbba3-84bf-419d-a859-03ff7e9ae954" height="400" />
+  <img src="https://github.com/user-attachments/assets/994cbba3-84bf-419d-a859-03ff7e9ae954" height="300" />
  </p>
 
 ### CANtact CLI commands
@@ -205,10 +203,10 @@ These are the available commands for this tool:
 
 SocketCAN is a software tool that works out-of-the-box in Linux systems. CANtact can be connected to a PC running a Linux distribution (Ubuntu or Debian) and the CAN interfaces will appear. 
 
-To use SocketCAN you must install the can utils package using the command `sudo apt-get install can-utils`
+To use SocketCAN you must install the can utils package using the command `sudo apt-get install can-utils`.
 
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/0c8004ff-e148-40a9-a5fb-b50386b89967" height="400" />
+  <img src="https://github.com/user-attachments/assets/0c8004ff-e148-40a9-a5fb-b50386b89967" height="370" />
  </p>
 
 ### SocketCAN utilities
