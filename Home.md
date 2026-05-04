@@ -1,6 +1,6 @@
 # CANtact
 
-<!---
+<---
 <p align=center>
     <img src="https://github.com/user-attachments/assets/f5ae393d-4fd6-4922-8caa-8b92729f64fc" width=35%>
 </p>
