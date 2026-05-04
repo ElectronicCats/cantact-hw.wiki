@@ -40,3 +40,7 @@
   * [Get Started](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#get-started)
     * [CANtact CLI](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#cantact-cli)
     * [SocketCAN](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#socketcan)
+
+***
+
+# [**FAQs**](https://github.com/ElectronicCats/cantact-hw/wiki/05.-FAQs)
