@@ -1,4 +1,5 @@
 # CANtact Overview
+<---
 
 ## Pinout
 
@@ -87,3 +88,4 @@ The MCP2515 is a popular stand-alone CAN (Controller Area Network) controller de
 * **Buffers:** 3 Transmit / 2 Receive
 
 * **Filters/Masks:** 6 Filters / 2 Masks
+--->
