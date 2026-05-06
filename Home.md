@@ -1,6 +1,5 @@
 # CANtact
 
-<!---
 <p align=center>
     <img src="https://github.com/user-attachments/assets/f5ae393d-4fd6-4922-8caa-8b92729f64fc" width=35%>
 </p>
@@ -108,7 +107,7 @@ CANtact is a high-end CAN bus interface tool based on the original CANtact desig
     <td colspan="3">15 mm</td>
   </tr>
  <tr>
-    <td colspan="4"><b>Dimensions: Connector</b></td>
+    <td colspan="4"><b>Dimensions: OBDII Connector</b></td>
   </tr>
   <tr>
     <td>Width</td>
@@ -134,4 +133,3 @@ CANtact is a high-end CAN bus interface tool based on the original CANtact desig
     <td><a href="https://github.com/ElectronicCats/cantact-hw/tree/master/case">Case STL</a></td>
   </tr></thead>
 </table>
---->
