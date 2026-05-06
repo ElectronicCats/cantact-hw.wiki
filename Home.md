@@ -1,7 +1,7 @@
 # CANtact
 
 <p align=center>
-    <img src="https://github.com/user-attachments/assets/f5ae393d-4fd6-4922-8caa-8b92729f64fc" width=35%>
+    <img src="https://github.com/user-attachments/assets/6a1c7064-2fe9-4dcf-a857-e3cd16f7a060" width=60%>
 </p>
 
 <p align=center>
