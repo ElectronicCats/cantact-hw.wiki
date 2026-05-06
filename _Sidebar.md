@@ -40,6 +40,8 @@
   * [Real Applications](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#real-applications)
     * [CANtact CLI](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#cantact-cli)
     * [SocketCAN](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#socketcan)
+      * [Receiving packets](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#receiving-packets)
+      * [Sending packets](https://github.com/ElectronicCats/cantact-hw/wiki/4.-Examples#sending-packets)
 
 ***
 
